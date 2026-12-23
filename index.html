@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corsiva — Informativa sulla Privacy / Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #f7f7f5;
+        --border: #e5e5e2;
+        --ink: #222220;
+        --muted: #5f5e5a;
+        --accent: #4338ca;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #161618;
+          --surface: #1f1f23;
+          --border: #2e2e34;
+          --ink: #ededeb;
+          --muted: #a1a1a6;
+          --accent: #818cf8;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 48px 24px 80px;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 24px;
+        margin-bottom: 32px;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--accent);
+        margin-bottom: 10px;
+      }
+      .badge {
+        display: inline-flex;
+        width: 28px;
+        height: 28px;
+        border-radius: 7px;
+        background: #4338ca;
+        color: #fff;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+      }
+      .meta {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      .pill {
+        font-size: 12px;
+        font-weight: 600;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+      }
+      h2 {
+        margin: 28px 0 8px;
+        font-size: 18px;
+        letter-spacing: -0.01em;
+      }
+      p, li {
+        font-size: 15px;
+        color: var(--muted);
+      }
+      strong { color: var(--ink); }
+      ul { padding-left: 20px; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px 20px;
+        margin: 20px 0;
+      }
+      hr {
+        border: none;
+        border-top: 1px solid var(--border);
+        margin: 44px 0;
+      }
+      a { color: var(--accent); }
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        font-size: 13px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand"><span class="badge">C</span> Corsiva</div>
+        <h1>Informativa sulla Privacy / Privacy Policy</h1>
+        <div class="meta">Ultimo aggiornamento / Last updated: 2026 &nbsp;·&nbsp; <a href="#english">English version below ↓</a></div>
+        <div class="pill-row">
+          <span class="pill">100% Locale &amp; Offline</span>
+          <span class="pill">Zero Raccolta Dati</span>
+          <span class="pill">Zero Telemetria</span>
+          <span class="pill">Zero Account Cloud</span>
+        </div>
+      </header>
+
+      <section id="italiano">
+        <div class="card">
+          <strong>In breve:</strong> Corsiva non raccoglie, non trasmette, non condivide e non vende alcun dato personale. Tutto ciò che inserisci nell'app (esami, voti, orari, note, PDF e backup) rimane esclusivamente sul tuo dispositivo sotto il tuo controllo.
+        </div>
+
+        <h2>1. Dati elaborati localmente</h2>
+        <p>
+          Corsiva archivia i tuoi dati universitari (percorsi di laurea, materie, voti, checklist, appelli, calendario, orario lezioni, note Markdown e file caricati nell'archivio interno) esclusivamente nella cartella locale del tuo dispositivo (ad esempio <code>%APPDATA%\Corsiva</code> su Windows).
+        </p>
+
+        <h2>2. Nessuna trasmissione verso server esterni</h2>
+        <ul>
+          <li>L'applicazione funziona integralmente <strong>offline</strong> e non richiede registrazione né account.</li>
+          <li>Non utilizziamo servizi di analisi (analytics), tracciamento pubblicitario, telemetria, crash reporter remoti o SDK di terze parti.</li>
+          <li>Gli eventuali collegamenti esterni a siti universitari inseriti dall'utente vengono aperti nel browser predefinito del sistema operativo solo su clic esplicito dell'utente.</li>
+        </ul>
+
+        <h2>3. Accesso a file e cartelle locali</h2>
+        <p>
+          Se scegli volontariamente di collegare una cartella locale di studio nelle Impostazioni (opzionale su Desktop), Corsiva vi accede esclusivamente <strong>in sola lettura</strong> per elencare e aprire i tuoi PDF/materiali locali, senza inviarli all'esterno né copiarli automaticamente altrove. I file importati nell'Archivio Interno restano memorizzati localmente sul dispositivo.
+        </p>
+
+        <h2>4. Backup cifrati (.corsiva.enc)</h2>
+        <p>
+          Corsiva consente di esportare manualmente un archivio di backup cifrato localmente con <strong>Scrypt + AES-256-GCM</strong> protetto da una password scelta esclusivamente dall'utente. Lo sviluppatore non ha mai accesso alla password né ai file di backup.
+        </p>
+
+        <h2>5. Acquisti tramite Store</h2>
+        <p>
+          Eventuali pagamenti o download effettuati tramite Microsoft Store, Google Play o Apple App Store sono gestiti interamente dalla piattaforma dello Store secondo le rispettive informative sulla privacy. Corsiva non riceve né memorizza dati di pagamento o dati anagrafici degli acquirenti.
+        </p>
+
+        <h2>6. Diritti dell'utente e cancellazione dati</h2>
+        <p>
+          Poiché tutti i dati risiedono solo sul tuo dispositivo, hai il pieno controllo: puoi esportarli in formato leggibile JSON, creare backup cifrati oppure eliminare definitivamente tutti i dati rimuovendo la cartella locale dell'app.
+        </p>
+
+        <h2>7. Contatti</h2>
+        <p>
+          Per domande o richieste di supporto relative a questa informativa, scrivi a:
+          <a href="mailto:davidecosta2003@gmail.com"><strong>davidecosta2003@gmail.com</strong></a>.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="english" lang="en">
+        <div class="card">
+          <strong>Summary:</strong> Corsiva does not collect, transmit, share, or sell any personal data. Everything you enter in the app (courses, grades, schedules, notes, PDFs, and backups) stays exclusively on your own device under your full control.
+        </div>
+
+        <h2>1. Local-Only Data Storage</h2>
+        <p>
+          Corsiva stores all university data (degrees, courses, grades, checklists, exam dates, weekly class timetables, Markdown notes, and files saved in the internal vault) strictly inside your operating system's local application data folder (e.g. <code>%APPDATA%\Corsiva</code> on Windows).
+        </p>
+
+        <h2>2. No External Data Transmission</h2>
+        <ul>
+          <li>Corsiva operates completely <strong>offline</strong> and requires no user account or sign-in.</li>
+          <li>We do not include analytics, advertising networks, telemetry, remote crash reporting, or third-party tracking SDKs.</li>
+          <li>External links added by the user (such as university portals) open in your default web browser only when you explicitly click them.</li>
+        </ul>
+
+        <h2>3. Local Folder &amp; File Access</h2>
+        <p>
+          If you optionally select an existing study folder in Settings on Desktop, Corsiva accesses it in <strong>read-only mode</strong> solely to display and open your local study files. No file contents ever leave your device.
+        </p>
+
+        <h2>4. Encrypted Backups (.corsiva.enc)</h2>
+        <p>
+          Users may manually export local backups encrypted with <strong>Scrypt + AES-256-GCM</strong> using a user-chosen password. The developer never receives or stores your password or backup files.
+        </p>
+
+        <h2>5. Store Purchases</h2>
+        <p>
+          Purchases and downloads via Microsoft Store, Google Play, or Apple App Store are processed exclusively by the respective store platform under its own privacy policy. Corsiva does not receive or store billing or identity details.
+        </p>
+
+        <h2>6. Data Control &amp; Deletion</h2>
+        <p>
+          Because all data lives exclusively on your device, you can export your study plan as standard JSON or delete all data at any time by removing the local Corsiva data folder.
+        </p>
+
+        <h2>7. Contact</h2>
+        <p>
+          For privacy questions or support, contact:
+          <a href="mailto:davidecosta2003@gmail.com"><strong>davidecosta2003@gmail.com</strong></a>.
+        </p>
+      </section>
+
+      <footer>
+        © 2026 CostaX · Corsiva — Local-First University Manager
+      </footer>
+    </main>
+  </body>
+</html>
